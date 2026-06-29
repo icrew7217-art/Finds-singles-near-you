@@ -1,0 +1,10 @@
+{
+  "name": "privacy-demo-prank",
+  "version": "1.0.0",
+  "description": "Educational privacy demo for tracking awareness",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Run on vercel serverless platforms'"
+  },
+  "dependencies": {}
+}
